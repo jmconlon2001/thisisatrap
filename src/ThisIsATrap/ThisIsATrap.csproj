@@ -16,7 +16,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="AngleSharp" Version="1.11.0" />
+    <PackageReference Include="AngleSharp" Version="1.11.1" />
     <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
     <PackageReference Include="MimeKit" Version="5.0.0" />
     <PackageReference Include="SmtpServer" Version="11.1.0" />
